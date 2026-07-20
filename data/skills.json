@@ -1,0 +1,29 @@
+{
+  "languages": ["Python", "JavaScript", "Java", "C++", "HTML", "CSS"],
+  "backend_data": ["Python", "SQL", "MySQL", "MongoDB", "RESTful data pipelines"],
+  "frontend": ["HTML", "CSS", "JavaScript", "Responsive Design", "Full-Stack Fundamentals"],
+  "ai_ml": [
+    "Scikit-learn", "Pandas", "NumPy", "Logistic Regression", 
+    "Random Forest", "XGBoost", "SVM", "Feature Engineering", 
+    "Generative AI", "Agentic AI foundations"
+  ],
+  "tools_platforms": ["Git/GitHub", "AWS (Cloud Foundations)", "VS Code", "Linux", "Microsoft Office"],
+  "certifications": [
+    {
+      "name": "AWS Academy Cloud Foundations",
+      "issuer": "Amazon Web Services (AWS)"
+    },
+    {
+      "name": "Database Structures and Management with MySQL",
+      "issuer": "Meta / Coursera"
+    },
+    {
+      "name": "Introduction to MongoDB",
+      "issuer": "MongoDB University"
+    },
+    {
+      "name": "Linux Fundamentals",
+      "issuer": "Linux Foundation"
+    }
+  ]
+}

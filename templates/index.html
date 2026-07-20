@@ -1,0 +1,431 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+  <div class="hero-bg-container">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="hero-grid-overlay"></div>
+  </div>
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-greeting">Hi, I'm <span class="highlight">{{ profile.name }}</span></h1>
+      
+      <!-- Rotating Typewriter Headline -->
+      <h2 class="hero-headline">
+        <span class="role-static">I am a </span>
+        <span class="role-text" id="role-text">Python Developer</span><span class="cursor">|</span>
+      </h2>
+      
+      <p class="hero-tagline">{{ profile.tagline }}</p>
+      
+      <div class="hero-contact-info">
+        <span><i class="fa-solid fa-location-dot"></i> {{ profile.location }}</span>
+        <span><i class="fa-solid fa-envelope"></i> <a href="mailto:{{ profile.email }}">{{ profile.email }}</a></span>
+        <span><i class="fa-solid fa-phone"></i> {{ profile.phone }}</span>
+      </div>
+      
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch <i class="fa-regular fa-paper-plane"></i></a>
+      </div>
+      
+      <div class="hero-socials">
+        <a href="{{ profile.github }}" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="{{ profile.linkedin }}" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <a href="#about" aria-label="Scroll Down">
+      <span class="mouse-icon"><span class="wheel"></span></span>
+    </a>
+  </div>
+</section>
+
+<!-- About Me Section -->
+<section id="about" class="about-section scroll-spy-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Get To Know Me</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="title-bar"></div>
+    </div>
+    
+    <div class="about-grid">
+      <div class="about-image-card">
+        <div class="avatar-glow"></div>
+        <div class="avatar-box">
+          <span class="avatar-initials">{{ profile.avatar_initials }}</span>
+          <span class="avatar-tech-badge">&lt;/&gt;</span>
+        </div>
+        <div class="quick-facts">
+          <div class="fact-item">
+            <span class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <div class="fact-details">
+              <h4>Class of 2026</h4>
+              <p>SR University B.Tech CS</p>
+            </div>
+          </div>
+          <div class="fact-item">
+            <span class="fact-icon"><i class="fa-solid fa-laptop-code"></i></span>
+            <div class="fact-details">
+              <h4>Specialization</h4>
+              <p>Python & GenAI / Agentic AI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="about-info">
+        <h3>Building the Future with Intelligent Systems</h3>
+        <p class="about-bio">{{ profile.bio }}</p>
+        
+        <div class="highlights-container">
+          <h4>Key Hackathon Milestones</h4>
+          <div class="hackathon-cards">
+            {% for ach in experience.achievements %}
+            <div class="hackathon-card">
+              <span class="trophy-icon"><i class="fa-solid fa-trophy"></i></span>
+              <div class="hackathon-info">
+                <h5>{{ ach.title }}</h5>
+                <p class="hackathon-org">{{ ach.org }}</p>
+                <p class="hackathon-desc">{{ ach.description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section scroll-spy-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">My Capabilities</span>
+      <h2 class="section-title">Technical Expertise</h2>
+      <div class="title-bar"></div>
+    </div>
+    
+    <div class="skills-grid">
+      <!-- Languages -->
+      <div class="skills-category-card">
+        <div class="card-glow"></div>
+        <div class="category-header">
+          <i class="fa-solid fa-code icon-lang"></i>
+          <h3>Languages</h3>
+        </div>
+        <div class="skills-tag-container">
+          {% for lang in skills.languages %}
+          <span class="skill-tag skill-lang">{{ lang }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <!-- AI / Machine Learning -->
+      <div class="skills-category-card highlight-card">
+        <div class="card-glow"></div>
+        <div class="category-header">
+          <i class="fa-solid fa-brain icon-ai"></i>
+          <h3>AI & Machine Learning</h3>
+        </div>
+        <div class="skills-tag-container">
+          {% for ai in skills.ai_ml %}
+          <span class="skill-tag skill-ai">{{ ai }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <!-- Backend & Data -->
+      <div class="skills-category-card">
+        <div class="card-glow"></div>
+        <div class="category-header">
+          <i class="fa-solid fa-server icon-backend"></i>
+          <h3>Backend & Data</h3>
+        </div>
+        <div class="skills-tag-container">
+          {% for be in skills.backend_data %}
+          <span class="skill-tag skill-backend">{{ be }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <!-- Frontend -->
+      <div class="skills-category-card">
+        <div class="card-glow"></div>
+        <div class="category-header">
+          <i class="fa-solid fa-desktop icon-frontend"></i>
+          <h3>Frontend</h3>
+        </div>
+        <div class="skills-tag-container">
+          {% for fe in skills.frontend %}
+          <span class="skill-tag skill-frontend">{{ fe }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <!-- Tools & Platforms -->
+      <div class="skills-category-card">
+        <div class="card-glow"></div>
+        <div class="category-header">
+          <i class="fa-solid fa-screwdriver-wrench icon-tools"></i>
+          <h3>Tools & Platforms</h3>
+        </div>
+        <div class="skills-tag-container">
+          {% for tool in skills.tools_platforms %}
+          <span class="skill-tag skill-tools">{{ tool }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    
+    <!-- Certifications -->
+    <div class="certifications-block">
+      <h3 class="certs-block-title"><i class="fa-solid fa-award"></i> Professional Certifications</h3>
+      <div class="certs-grid">
+        {% for cert in skills.certifications %}
+        <div class="cert-item">
+          <div class="cert-badge-glow"></div>
+          <span class="cert-icon"><i class="fa-solid fa-circle-check"></i></span>
+          <div class="cert-details">
+            <h4>{{ cert.name }}</h4>
+            <p>{{ cert.issuer }}</p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects-section scroll-spy-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">What I've Built</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="title-bar"></div>
+    </div>
+    
+    <!-- Dynamic Tag Filtering -->
+    <div class="projects-filter-bar">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="agentic-ai">Agentic AI</button>
+      <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+    </div>
+    
+    <div class="projects-grid-container">
+      {% for project in projects %}
+      <!-- Assign custom data-tags for JS filtering based on title/tags -->
+      {% set project_filters = [] %}
+      {% if 'Agentic' in project.title or 'RAG' in project.title %}
+        {% set _ = project_filters.append('agentic-ai') %}
+      {% endif %}
+      {% if 'Fraud' in project.title or 'Forecasting' in project.title %}
+        {% set _ = project_filters.append('machine-learning') %}
+      {% endif %}
+      {% if 'Python' in project.tags or 'python' in project.tags or project.id in [1, 2, 3] %}
+        {% set _ = project_filters.append('python') %}
+      {% endif %}
+      
+      <div class="project-wrapper {% if project.flagship %}flagship-wrapper{% endif %}" data-categories="{{ project_filters | join(' ') }}">
+        <div class="project-card-container">
+          <div class="project-card-glow"></div>
+          <div class="project-card">
+            
+            <div class="project-header" style="background: {{ project.image_placeholder }}">
+              {% if project.flagship %}
+              <div class="flagship-badge"><i class="fa-solid fa-star"></i> Flagship Project</div>
+              {% endif %}
+              <span class="project-date">{{ project.date }}</span>
+              <div class="project-header-code">&lt;{{ project.role }}&gt;</div>
+            </div>
+            
+            <div class="project-body">
+              <h3 class="project-title">{{ project.title }}</h3>
+              <p class="project-desc">{{ project.description }}</p>
+              
+              <div class="project-tech-stack">
+                <strong>Tech Stack:</strong>
+                <div class="project-tech-tags">
+                  {% for tag in project.tags %}
+                  <span class="tech-tag">{{ tag }}</span>
+                  {% endfor %}
+                </div>
+              </div>
+            </div>
+            
+            <div class="project-footer">
+              <a href="{{ project.github }}" target="_blank" class="project-link-btn" aria-label="View Code on GitHub">
+                <i class="fa-brands fa-github"></i> Source Code
+              </a>
+              {% if project.demo %}
+              <a href="{{ project.demo }}" target="_blank" class="project-link-btn btn-demo" aria-label="View Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              {% endif %}
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="education-section scroll-spy-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">My Learning History</span>
+      <h2 class="section-title">Education</h2>
+      <div class="title-bar"></div>
+    </div>
+    
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      
+      {% for edu in experience.education %}
+      <div class="timeline-item-wrapper">
+        <div class="timeline-dot-container">
+          <div class="timeline-dot"></div>
+        </div>
+        <div class="timeline-card-container">
+          <div class="timeline-card-glow"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <span class="timeline-date">{{ edu.duration }}</span>
+              <h3 class="timeline-degree">{{ edu.degree }}</h3>
+              <h4 class="timeline-institution">{{ edu.institution }} <span class="timeline-loc"><i class="fa-solid fa-location-dot"></i> {{ edu.location }}</span></h4>
+            </div>
+            <div class="timeline-card-body">
+              {% if edu.coursework %}
+              <div class="timeline-coursework">
+                <strong>Relevant Coursework:</strong>
+                <div class="course-tags">
+                  {% for course in edu.coursework %}
+                  <span class="course-tag">{{ course }}</span>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+              
+              <ul class="timeline-highlights">
+                {% for hl in edu.highlights %}
+                <li>{{ hl }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section scroll-spy-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Let's Build Something</span>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="title-bar"></div>
+    </div>
+    
+    <div class="contact-grid">
+      <div class="contact-card-info">
+        <div class="contact-info-glow"></div>
+        <h3>Let's collaborate on AI & Full-Stack solutions!</h3>
+        <p>I am seeking Python Developer, Full-Stack Developer, or Agentic AI/ML roles. Feel free to reach out directly via phone, email, or send a message using the form.</p>
+        
+        <div class="contact-methods">
+          <div class="contact-method-item">
+            <span class="method-icon"><i class="fa-solid fa-phone"></i></span>
+            <div class="method-details">
+              <h4>Call Me</h4>
+              <p><a href="tel:{{ profile.phone }}">{{ profile.phone }}</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-method-item">
+            <span class="method-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div class="method-details">
+              <h4>Email Me</h4>
+              <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-method-item">
+            <span class="method-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div class="method-details">
+              <h4>Location</h4>
+              <p>{{ profile.location }}</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-connect-socials">
+          <h4>Social Profiles</h4>
+          <div class="social-links-grid">
+            <a href="{{ profile.github }}" target="_blank" class="btn-social-connect"><i class="fa-brands fa-github"></i> GitHub ↗</a>
+            <a href="{{ profile.linkedin }}" target="_blank" class="btn-social-connect"><i class="fa-brands fa-linkedin-in"></i> LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-card-form">
+        <div class="contact-form-glow"></div>
+        <form id="contactForm" class="modern-contact-form">
+          <div class="form-row">
+            <div class="form-group-custom">
+              <label for="name">Your Name</label>
+              <div class="input-wrapper">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group-custom">
+              <label for="email">Your Email</label>
+              <div class="input-wrapper">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group-custom">
+              <label for="message">Message</label>
+              <div class="input-wrapper text-area-wrapper">
+                <i class="fa-regular fa-comment-dots"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Let's talk about..." required></textarea>
+              </div>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-submit" id="submitBtn">
+            <span>Send Message</span> <i class="fa-regular fa-paper-plane"></i>
+          </button>
+          
+          <div id="formStatus" class="form-status-msg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

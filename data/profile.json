@@ -1,0 +1,13 @@
+{
+  "name": "N. Lalith Mohan",
+  "title": "Python Developer | Full-Stack Developer | Agentic AI & Generative AI Engineer",
+  "tagline": "Building intelligent full-stack systems and autonomous AI solutions",
+  "bio": "Computer Science graduate from SR University (Class of 2026) specializing in Python development, machine learning, and full-stack web development. I have independently designed, built, and evaluated end-to-end ML pipelines, including a real-time fraud-detection system and a stock-price forecasting model that achieved 99.85% precision. I am comfortable across the stack with HTML, CSS, JavaScript on the frontend and Python, SQL, MongoDB on the backend, and am actively building toward LLM-driven, agentic AI applications.",
+  "email": "lalithmohan204@gmail.com",
+  "phone": "+91-6305496371",
+  "github": "https://github.com/lalithmohan",
+  "linkedin": "https://www.linkedin.com/in/lalith-mohan-940069292",
+  "location": "Hyderabad, India",
+  "resume_url": "/static/resume.pdf",
+  "avatar_initials": "NL"
+}

@@ -1,0 +1,47 @@
+{
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "SR University",
+      "duration": "Nov 2022 – Apr 2026",
+      "location": "Warangal, India",
+      "coursework": [
+        "Data Structures", "Algorithms", "Machine Learning", 
+        "Computer Architecture", "OOP", "Operating Systems", 
+        "Network Security", "Data Mining"
+      ],
+      "highlights": [
+        "Focused on Python development, machine learning models, and full-stack web architectures.",
+        "Independently designed and built end-to-end ML pipelines."
+      ]
+    },
+    {
+      "degree": "Intermediate (MPC)",
+      "institution": "SR Intermediate College",
+      "duration": "Jun 2020 – May 2022",
+      "location": "Telangana, India",
+      "coursework": ["Mathematics", "Physics", "Chemistry"],
+      "highlights": ["Developed strong analytical reasoning and foundational problem-solving skills."]
+    },
+    {
+      "degree": "Secondary School Certificate",
+      "institution": "Raman High School",
+      "duration": "Completed Mar 2020",
+      "location": "Telangana, India",
+      "coursework": [],
+      "highlights": ["Graduated with high scholastic performance."]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Top 15 Finish — B.Tech College Hackathon",
+      "org": "SR University",
+      "description": "Led a project team to secure a top-15 position out of 50+ competing teams at the university-wide annual B.Tech hackathon."
+    },
+    {
+      "title": "Finalist — Bharat Tech League Hackathon",
+      "org": "VNR College, Hyderabad",
+      "description": "Reached the final stage of the prestigious regional hackathon, pitching automated tech solutions to panel judges."
+    }
+  ]
+}

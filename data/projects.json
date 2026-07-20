@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Agentic RAG Chatbot",
+    "role": "Agentic AI Engineer",
+    "tags": ["Python", "LLMs", "LangChain", "LlamaIndex", "Vector Databases", "Agentic Frameworks"],
+    "tech_stack": "Python, LLMs, LangChain/LlamaIndex, Vector Databases, Agentic Frameworks",
+    "description": "Designed and implemented a Retrieval-Augmented Generation (RAG) chatbot utilizing autonomous AI agents. The system fetches contextual information from a custom knowledge base to generate highly accurate, domain-specific responses, demonstrating advanced prompt engineering and LLM orchestration.",
+    "featured": true,
+    "flagship": true,
+    "date": "Present",
+    "github": "https://github.com/lalithmohan",
+    "demo": "",
+    "image_placeholder": "linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)"
+  },
+  {
+    "id": 2,
+    "title": "Fraud Detection System for Online Payments",
+    "role": "Machine Learning Engineer",
+    "tags": ["Python", "Scikit-learn", "Pandas", "Logistic Regression", "Random Forest"],
+    "tech_stack": "Python, Scikit-learn, Pandas, Logistic Regression, Random Forest",
+    "description": "Built an end-to-end fraud-detection pipeline in Python, covering data collection, cleaning, and feature engineering on live transaction data. Trained and benchmarked classifiers to flag fraudulent transactions in real time, tuning model thresholds to cut false positives while preserving high detection accuracy.",
+    "featured": true,
+    "flagship": false,
+    "date": "Jun 2023",
+    "github": "https://github.com/lalithmohan",
+    "demo": "",
+    "image_placeholder": "linear-gradient(135deg, #0f172a 0%, #111827 100%)"
+  },
+  {
+    "id": 3,
+    "title": "Google Stock Price Forecasting Using Machine Learning",
+    "role": "Data Scientist",
+    "tags": ["Python", "SVM", "Random Forest", "XGBoost", "Pandas", "Matplotlib"],
+    "tech_stack": "Python, SVM, Random Forest, XGBoost, Pandas, Matplotlib",
+    "description": "Built and compared regression models to forecast Google's closing stock price on 5 years of historical data (2020-2025). Cleaned data, engineered normalized features, and achieved 99.85% precision with the Random Forest model, evaluated using MAE, MSE, RMSE, and R-squared scores.",
+    "featured": true,
+    "flagship": false,
+    "date": "Mar 2025",
+    "github": "https://github.com/lalithmohan",
+    "demo": "",
+    "image_placeholder": "linear-gradient(135deg, #0f172a 0%, #064e3b 100%)"
+  }
+]
